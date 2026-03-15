@@ -1,2 +1,2 @@
 # My-python-projects-
-Hey guys I am learning pythonl(it's my day 3) and I daily post my new projects here so come here daily watch my projects and give me tip's also tell me mistakes I maden. A request for pro programers : you are senior so help me to also be pro
+"I’m on my third day of learning Python and plan to post my daily projects here. I’m looking for honest feedback—please point out my mistakes and share any 'pro tips' you have. To the senior developers here: I’d value any guidance on how to level up from a beginner to a professional."
