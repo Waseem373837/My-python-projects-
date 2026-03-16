@@ -1,2 +1,2 @@
 # My-python-projects-
-"I’m on my third day of learning Python and plan to post my daily projects here. I’m looking for honest feedback—please point out my mistakes and share any 'pro tips' you have. To the senior developers here: I’d value any guidance on how to level up from a beginner to a professional."
+Python Journey (Started Mar 10). Posting daily projects to track progress from beginner to pro. Current Focus: Loops & Functions. Seniors: Please roast my logic and help me write "Pythonic" code. Every tip helps!
